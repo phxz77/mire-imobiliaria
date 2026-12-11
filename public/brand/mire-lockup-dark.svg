@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none">
+  <path d="M8 48V23L24 37 40 23V48" stroke="#141311" stroke-width="1.6"/>
+  <path d="M8 48H40" stroke="#141311" stroke-width="1.6"/>
+  <path d="M24 15.2 26.4 17.6 24 20 21.6 17.6 24 15.2Z" fill="#9A7844"/>
+  <text x="58" y="38" fill="#141311" font-family="Georgia, serif" font-size="28" letter-spacing="8">MIRE</text>
+  <text x="60" y="52" fill="#6F675F" font-family="Arial, sans-serif" font-size="8" letter-spacing="3.2">IMOBILIÁRIA</text>
+</svg>
